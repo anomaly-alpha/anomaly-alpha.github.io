@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
 
+# Never rendered to a visitor, so there is nothing here for a crawler to index.
+Disallow: /tests/
+Disallow: /docs/
+Disallow: /serp-dumps/
+
 Sitemap: https://anomaly-alpha.github.io/sitemap.xml

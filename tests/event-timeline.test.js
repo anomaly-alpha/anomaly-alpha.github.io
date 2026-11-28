@@ -447,6 +447,40 @@ test('the event page freshness fields are not stale', function () {
   assert.ok(html.indexOf('Last updated: <time datetime="' + signals.updated + '">') !== -1);
 });
 
+// Re-checking the creator dataset advances its `updated` far more often than the rendered
+// timeline changes. If the snapshot date simply adopted the newer dataset date, the page and
+// event-signals.json would disagree the moment anyone ran the creator audit, and the page
+// would claim a freshness its content does not have.
+test('an unchanged timeline keeps the snapshot date instead of adopting a newer dataset date', function () {
+  var os = require('os');
+  var tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'event-timeline-'));
+  try {
+    fs.mkdirSync(path.join(tmp, 'data'));
+    fs.mkdirSync(path.join(tmp, 'guide', 'event'), { recursive: true });
+    ['youtube-creators.json', 'game-context.json'].forEach(function (f) {
+      fs.copyFileSync(path.join(ROOT, 'data', f), path.join(tmp, 'data', f));
+    });
+    fs.copyFileSync(path.join(ROOT, 'guide', 'event', 'index.html'), path.join(tmp, 'guide', 'event', 'index.html'));
+
+    var committed = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'event-signals.json'), 'utf8'));
+    fs.writeFileSync(path.join(tmp, 'data', 'event-signals.json'), JSON.stringify(committed, null, 2) + '\n', 'utf8');
+
+    var creatorsPath = path.join(tmp, 'data', 'youtube-creators.json');
+    var creators = JSON.parse(fs.readFileSync(creatorsPath, 'utf8'));
+    // Force a dataset date the page cannot already be carrying, so the case under test is
+    // always exercised rather than silently skipped when the two dates happen to agree.
+    creators.updated = committed.updated === '2099-12-31' ? '2099-12-30' : '2099-12-31';
+    fs.writeFileSync(creatorsPath, JSON.stringify(creators, null, 2) + '\n', 'utf8');
+
+    var result = timeline.generate({ rootDir: tmp });
+    assert.strictEqual(result.changed, false, 'the timeline block should be byte-identical');
+    assert.strictEqual(JSON.parse(result.signalsJson).updated, committed.updated,
+      'an unchanged timeline must keep the date already on the page');
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+});
+
 // =====================================================================
 // SUMMARY
 // =====================================================================

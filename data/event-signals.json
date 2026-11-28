@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-11-28",
   "window": {
     "days": 7,
     "minVideos": 5,
@@ -7,24 +7,63 @@
   },
   "bursts": [
     {
-      "start": "2026-11-14",
-      "end": "2026-11-20",
-      "videoCount": 26,
+      "start": "2026-11-22",
+      "end": "2026-11-28",
+      "videoCount": 16,
       "creatorCount": 7,
-      "status": "derived",
-      "label": "Update 3.8",
+      "status": "unlabelled",
+      "label": null,
       "entityId": null,
       "source": null,
       "guideHref": null,
       "topCategory": "Events",
       "categories": {
-        "Events": 9,
-        "Updates": 8,
+        "Events": 6,
         "Gameplay": 5,
-        "Livestreams": 3,
+        "Guides": 3,
+        "Team Building": 1,
+        "Updates": 1
+      },
+      "videos": [
+        "QEe6zao7F_M",
+        "cpj1j0mTxGA",
+        "rvRPaCWZpZ8",
+        "lCKO-nuCY-g",
+        "kSV9BFKI_Ys",
+        "3LKLKLAPqcQ",
+        "xWkHe-ZCv7s",
+        "4am0Jx6k5W0",
+        "4IVYa2YTHBY",
+        "Nk0cRrAN2-Y",
+        "cae6wpuaPHw",
+        "lduMcIbvguQ",
+        "GREZpCsF2-0",
+        "pTJZV4sHER4",
+        "tV7u9cnt0N0",
+        "FV8jHEDtN6k"
+      ]
+    },
+    {
+      "start": "2026-11-15",
+      "end": "2026-11-21",
+      "videoCount": 25,
+      "creatorCount": 8,
+      "status": "derived",
+      "label": "Update 3.8",
+      "entityId": null,
+      "source": null,
+      "guideHref": null,
+      "topCategory": "Updates",
+      "categories": {
+        "Updates": 10,
+        "Events": 7,
+        "Gameplay": 5,
+        "Livestreams": 2,
         "Tier Lists": 1
       },
       "videos": [
+        "0lbCSPwWLC0",
+        "apsWwLfgE0I",
         "ZXmB8-wrx5Q",
         "NQnVrTDr5h0",
         "Rlz-atWaBT8",
@@ -47,16 +86,13 @@
         "A4rx5csmOcM",
         "4GO7o_rEqxk",
         "e6sCO7Gk6Bw",
-        "otmlxHRat-Q",
-        "ov3LMcpUBEE",
-        "DJNqKPMMnXk",
-        "Sq9U9t1P4b8"
+        "otmlxHRat-Q"
       ]
     },
     {
-      "start": "2026-11-07",
-      "end": "2026-11-13",
-      "videoCount": 26,
+      "start": "2026-11-08",
+      "end": "2026-11-14",
+      "videoCount": 27,
       "creatorCount": 10,
       "status": "confirmed",
       "label": "Faction Recruitment",
@@ -70,12 +106,15 @@
       "guideHref": "/guide/beginners/",
       "topCategory": "Events",
       "categories": {
-        "Events": 13,
+        "Events": 14,
         "Gameplay": 7,
         "Team Building": 4,
         "Livestreams": 2
       },
       "videos": [
+        "ov3LMcpUBEE",
+        "DJNqKPMMnXk",
+        "Sq9U9t1P4b8",
         "M9v0LR6qmIk",
         "13IACa54UIQ",
         "BDdBEzLtSYA",
@@ -99,16 +138,14 @@
         "bhrEdHFdx6A",
         "4dx2t-wmJsA",
         "dVPcBKHdVSQ",
-        "URRPl8kY9XI",
-        "_N_4zobsTWA",
-        "XtcZhI82Xfo"
+        "URRPl8kY9XI"
       ]
     },
     {
-      "start": "2026-10-31",
-      "end": "2026-11-06",
-      "videoCount": 24,
-      "creatorCount": 9,
+      "start": "2026-11-01",
+      "end": "2026-11-07",
+      "videoCount": 20,
+      "creatorCount": 8,
       "status": "confirmed",
       "label": "Trick or Treat",
       "entityId": "trick-or-treat",
@@ -121,13 +158,15 @@
       "guideHref": "/guide/event/",
       "topCategory": "Events",
       "categories": {
-        "Events": 14,
+        "Events": 11,
         "Tier Lists": 4,
         "Gameplay": 3,
-        "Livestreams": 2,
-        "Guides": 1
+        "Guides": 1,
+        "Livestreams": 1
       },
       "videos": [
+        "_N_4zobsTWA",
+        "XtcZhI82Xfo",
         "Gtk7IanJULU",
         "IbFs7BI6ybw",
         "BcRRt-rUmRI",
@@ -145,20 +184,14 @@
         "rWiIpQH4cHw",
         "YZXV62mJFWM",
         "MUlDGEW7eBA",
-        "9EB8HRh2ylc",
-        "AuXyUTL85cI",
-        "CvGfH0fJn-8",
-        "ejLWNWAYgyw",
-        "z2aG7UMHQv8",
-        "92hAb_bvofM",
-        "v6VSgbnO6RA"
+        "9EB8HRh2ylc"
       ]
     },
     {
-      "start": "2026-10-24",
-      "end": "2026-10-30",
-      "videoCount": 29,
-      "creatorCount": 8,
+      "start": "2026-10-25",
+      "end": "2026-10-31",
+      "videoCount": 28,
+      "creatorCount": 7,
       "status": "confirmed",
       "label": "Trick or Treat",
       "entityId": "trick-or-treat",
@@ -171,13 +204,19 @@
       "guideHref": "/guide/event/",
       "topCategory": "Events",
       "categories": {
-        "Events": 12,
-        "Gameplay": 5,
-        "Guides": 5,
-        "Updates": 4,
-        "Livestreams": 3
+        "Events": 15,
+        "Guides": 4,
+        "Livestreams": 4,
+        "Gameplay": 3,
+        "Updates": 2
       },
       "videos": [
+        "AuXyUTL85cI",
+        "CvGfH0fJn-8",
+        "ejLWNWAYgyw",
+        "z2aG7UMHQv8",
+        "92hAb_bvofM",
+        "v6VSgbnO6RA",
         "qb6hWWX1Kr0",
         "E9TqBxmTuM4",
         "IoI-mak2p5I",
@@ -199,35 +238,35 @@
         "CsBpoj0h2kc",
         "Yuxu3uiSnpI",
         "dkzq2FVg_UY",
-        "X4dq1ff6JQA",
+        "X4dq1ff6JQA"
+      ]
+    },
+    {
+      "start": "2026-10-19",
+      "end": "2026-10-24",
+      "videoCount": 26,
+      "creatorCount": 8,
+      "status": "derived",
+      "label": "Update 3.7",
+      "entityId": null,
+      "source": null,
+      "guideHref": null,
+      "topCategory": "Updates",
+      "categories": {
+        "Updates": 10,
+        "Events": 7,
+        "Gameplay": 6,
+        "Livestreams": 2,
+        "Guides": 1
+      },
+      "videos": [
         "IQmgXG011PM",
         "Z3N6BceB3TU",
         "W0KV5Hf_6x4",
         "clp4FcJHmzg",
         "3VmRUbqhTWs",
         "pN4tKDmdIKs",
-        "q4Mwyb74H30"
-      ]
-    },
-    {
-      "start": "2026-10-17",
-      "end": "2026-10-23",
-      "videoCount": 24,
-      "creatorCount": 7,
-      "status": "derived",
-      "label": "Update 3.7",
-      "entityId": null,
-      "source": null,
-      "guideHref": null,
-      "topCategory": "Events",
-      "categories": {
-        "Events": 9,
-        "Updates": 9,
-        "Gameplay": 4,
-        "Livestreams": 1,
-        "Tier Lists": 1
-      },
-      "videos": [
+        "q4Mwyb74H30",
         "8o1KE1_OGO0",
         "PQs3dCpC24o",
         "fVuOHMN_8YE",
@@ -246,19 +285,14 @@
         "hkWTI3erN2I",
         "vUNIhdD2mRA",
         "_VoCVROT-mc",
-        "EClXP5eE-bw",
-        "29GJpWBjEDs",
-        "iQi8iFx52Pw",
-        "o3spJYPvP-E",
-        "p4_7nFZqVSU",
-        "jwMBZoI3baI"
+        "EClXP5eE-bw"
       ]
     },
     {
-      "start": "2026-10-10",
-      "end": "2026-10-16",
-      "videoCount": 11,
-      "creatorCount": 5,
+      "start": "2026-10-11",
+      "end": "2026-10-17",
+      "videoCount": 15,
+      "creatorCount": 6,
       "status": "confirmed",
       "label": "Lock & Reload",
       "entityId": "lock-and-reload",
@@ -271,12 +305,19 @@
       "guideHref": "/guide/creators/",
       "topCategory": "Events",
       "categories": {
-        "Events": 6,
+        "Events": 8,
         "Guides": 3,
         "Gameplay": 1,
-        "Team Building": 1
+        "Team Building": 1,
+        "Tier Lists": 1,
+        "Updates": 1
       },
       "videos": [
+        "29GJpWBjEDs",
+        "iQi8iFx52Pw",
+        "o3spJYPvP-E",
+        "p4_7nFZqVSU",
+        "jwMBZoI3baI",
         "wiQtWcBNHts",
         "wouY_njruFM",
         "cDiYl43pawY",
@@ -286,32 +327,27 @@
         "FXJEVp5DQG4",
         "kDqQ3IfkQzc",
         "JjytTqc_Jr4",
-        "lbN7SeV1vSM",
-        "6i2O9Qf8uHs"
+        "lbN7SeV1vSM"
       ]
     },
     {
-      "start": "2026-10-03",
-      "end": "2026-10-09",
-      "videoCount": 11,
+      "start": "2026-10-04",
+      "end": "2026-10-10",
+      "videoCount": 10,
       "creatorCount": 5,
-      "status": "confirmed",
-      "label": "Art's Outlet",
-      "entityId": "arts-outlet",
-      "source": {
-        "publisher": "Invincible: Guarding the Globe (official)",
-        "title": "Art Rosenbaum got inspired and the equipment shop will never be the same",
-        "url": "https://www.facebook.com/InvincibleGtG/posts/art-rosenbaum-got-inspired-and-the-equipment-shop-will-never-be-the-sameswing-by/642054355635524",
-        "verifiedAt": "2026-11-01"
-      },
-      "guideHref": "/guide/beginners/",
+      "status": "unlabelled",
+      "label": null,
+      "entityId": null,
+      "source": null,
+      "guideHref": null,
       "topCategory": "Gameplay",
       "categories": {
-        "Gameplay": 7,
+        "Gameplay": 6,
         "Events": 3,
         "Guides": 1
       },
       "videos": [
+        "6i2O9Qf8uHs",
         "1QEE0Mb5WRM",
         "ALHFAkF29vk",
         "7jP2sNN9VKg",
@@ -320,15 +356,13 @@
         "JERbBuh-eOk",
         "ezcqCuJQg5g",
         "t5iDbRzLdJI",
-        "LhhEuOSagd0",
-        "r5wksZNd7ZY",
-        "M8VDHzE28yo"
+        "LhhEuOSagd0"
       ]
     },
     {
-      "start": "2026-09-26",
-      "end": "2026-10-02",
-      "videoCount": 10,
+      "start": "2026-09-27",
+      "end": "2026-10-03",
+      "videoCount": 11,
       "creatorCount": 7,
       "status": "unlabelled",
       "label": null,
@@ -337,12 +371,13 @@
       "guideHref": null,
       "topCategory": "Events",
       "categories": {
-        "Events": 6,
-        "Gameplay": 2,
-        "Guides": 1,
-        "Livestreams": 1
+        "Events": 7,
+        "Gameplay": 3,
+        "Guides": 1
       },
       "videos": [
+        "r5wksZNd7ZY",
+        "M8VDHzE28yo",
         "D3DzitI4Ivc",
         "D6vJjLx06kI",
         "5BDMQSkk28E",
@@ -351,14 +386,13 @@
         "8_CXQ3FSkrE",
         "qKPLZAM3FU0",
         "PiFQmA3KaLc",
-        "G6yRvEUcRX4",
-        "qPlTBMcGDLk"
+        "G6yRvEUcRX4"
       ]
     },
     {
-      "start": "2026-09-19",
-      "end": "2026-09-25",
-      "videoCount": 8,
+      "start": "2026-09-20",
+      "end": "2026-09-26",
+      "videoCount": 7,
       "creatorCount": 5,
       "status": "unlabelled",
       "label": null,
@@ -367,27 +401,27 @@
       "guideHref": null,
       "topCategory": "Gameplay",
       "categories": {
-        "Gameplay": 4,
-        "Events": 2,
+        "Gameplay": 3,
+        "Events": 1,
         "Guides": 1,
+        "Livestreams": 1,
         "Updates": 1
       },
       "videos": [
+        "qPlTBMcGDLk",
         "j3cn5D-8Bbk",
         "5ZvcezDduAI",
         "-sS1LA0f18k",
         "aMdPAHQR8t4",
         "WRMBqOv0A2U",
-        "AnXSM0liVyw",
-        "WZKb4_2Xbi0",
-        "dYdTwfQsTJw"
+        "AnXSM0liVyw"
       ]
     },
     {
       "start": "2026-09-13",
-      "end": "2026-09-18",
-      "videoCount": 10,
-      "creatorCount": 7,
+      "end": "2026-09-19",
+      "videoCount": 12,
+      "creatorCount": 8,
       "status": "derived",
       "label": "Update 3.6",
       "entityId": null,
@@ -396,11 +430,14 @@
       "topCategory": "Updates",
       "categories": {
         "Updates": 7,
-        "Events": 1,
+        "Events": 2,
+        "Gameplay": 1,
         "Guides": 1,
         "Livestreams": 1
       },
       "videos": [
+        "WZKb4_2Xbi0",
+        "dYdTwfQsTJw",
         "nLlG0w7sUgU",
         "UcgJajY53VQ",
         "AXSxYMKt47E",

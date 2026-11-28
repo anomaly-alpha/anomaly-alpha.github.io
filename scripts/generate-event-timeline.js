@@ -431,13 +431,6 @@ function generate(options) {
 
   var labelled = buildSignals(creatorsData, contextData);
 
-  var signals = {
-    updated: creatorsData.updated,
-    window: { days: BURST_WINDOW_DAYS, minVideos: MIN_BURST_VIDEOS, minCreators: MIN_BURST_CREATORS },
-    bursts: labelled.map(function (entry) { return entry.signal; })
-  };
-  var signalsJson = JSON.stringify(signals, null, 2) + '\n';
-
   var pageHtml = fs.readFileSync(pagePath, 'utf8');
   var eol = pageHtml.indexOf('\r\n') === -1 ? '\n' : '\r\n';
   var block = renderTimelineHtml(labelled);
@@ -449,6 +442,27 @@ function generate(options) {
   // The rendered block is built with LF while the page is CRLF, so compare normalised or
   // every run looks like a change and the freshness fields move on every build.
   var changed = previous.replace(/\r\n/g, '\n').trim() !== block.replace(/\r\n/g, '\n').trim();
+
+  // The snapshot date has to equal the page's content date, or the page claims a freshness it
+  // does not have. creatorsData.updated advances every time the creator dataset is re-checked,
+  // which is far more often than the timeline itself changes, so an unchanged block keeps the
+  // date already on the page instead of adopting the newer dataset date.
+  var signalsPath = path.join(rootDir, 'data', 'event-signals.json');
+  var carriedUpdated = null;
+  if (!changed && fs.existsSync(signalsPath)) {
+    try {
+      carriedUpdated = JSON.parse(fs.readFileSync(signalsPath, 'utf8')).updated || null;
+    } catch (err) {
+      carriedUpdated = null;
+    }
+  }
+
+  var signals = {
+    updated: carriedUpdated || creatorsData.updated,
+    window: { days: BURST_WINDOW_DAYS, minVideos: MIN_BURST_VIDEOS, minCreators: MIN_BURST_CREATORS },
+    bursts: labelled.map(function (entry) { return entry.signal; })
+  };
+  var signalsJson = JSON.stringify(signals, null, 2) + '\n';
 
   var nextHtml = replaceRegion(pageHtml, block);
   if (eol === '\r\n') nextHtml = nextHtml.replace(/(?<!\r)\n/g, '\r\n');
