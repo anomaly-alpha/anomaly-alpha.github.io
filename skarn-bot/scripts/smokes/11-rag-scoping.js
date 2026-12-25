@@ -3,7 +3,7 @@
 // another user's messages on a public server. Assertions cover BOTH scoping
 // layers: the embedding query (getRecentMessageEmbeddings) AND the cache read
 // (app_state key read inside buildContext, which feeds ragLine into the prompt).
-const { db, getRecentMessageEmbeddings } = require('../../db/database');
+const { db, getRecentMessageEmbeddings, setUserPreference } = require('../../db/database');
 const { buildContext } = require('../../features/promptContext');
 
 function assert(label, cond) {
@@ -52,6 +52,11 @@ db.prepare('INSERT OR REPLACE INTO app_state (key, value, updated_at) VALUES (?,
 // real data instead of passing vacuously with an empty ragLine. Fixed code never
 // reads this key.
 db.prepare('INSERT OR REPLACE INTO app_state (key, value, updated_at) VALUES (?, ?, ?)').run('rag_c1', JSON.stringify(['uB private cached text']), now2);
+
+// Personal context (including the RAG cache read) is gated on canInteract(),
+// which requires proactive_opt_in = 1.
+setUserPreference('uA', 'g1', 'proactive_opt_in', 1);
+setUserPreference('uB', 'g1', 'proactive_opt_in', 1);
 
 var ctx = buildContext('uA', 'g1', 'c1', { roleNature: 'casual', userContent: 'a sufficiently long user message that reaches the rag block', interactionCount: 1 });
 assert('uA cache read is user-scoped (own text present)', ctx.ragLine && ctx.ragLine.indexOf('uA secret cached') !== -1);

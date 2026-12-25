@@ -1,7 +1,7 @@
 // ===== PERSONA INVARIANTS =====
 // Guards the deterministic persona logic (no LLM involved). DB-backed functions
 // are seeded first. All assertions are pure-string / DB-seeded — no OpenAI.
-const { db, addMemoryEntry } = require('../../db/database');
+const { db, addMemoryEntry, setUserPreference } = require('../../db/database');
 const { getSocraticQuestion } = require('../../features/wisdom/socraticEngine');
 const mood = require('../../features/mood/moodManager');
 const { getEmotionDirective, mapAnalyzerEmotion } = require('../../features/wisdom/emotionalIntelligence');
@@ -65,6 +65,8 @@ assert('no philosopher names in prompt', !names.some((n) => prompt.toLowerCase()
 
 // Seed a fact (source='etch') so memoryLine is non-empty — the untrusted_data
 // assertion must check real wrapped content, not the literal tag inside SKARN_RULES.
+// Personal context is gated on canInteract(), which requires proactive_opt_in = 1.
+setUserPreference('uPrimary', 'gPrimary', 'proactive_opt_in', 1);
 addMemoryEntry('uPrimary', 'gPrimary', 'etch', 'fact', 'this is a seeded fact to verify untrusted-data wrapping', 1.0, null);
 
 // A ≥50-char message with a socratic trigger: passes the analyzer gate (Task 1).
