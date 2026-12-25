@@ -11,6 +11,7 @@
   ],
   "scripts": {
     "start": "node scripts/serve.js",
+    "test": "npm run test:ads-txt && npm run test:ads-fallback && npm run test:creators && npm run test:creator-audit && npm run test:structured-data && npm run test:music && npm run test:nav && npm run test:watch-pages && npm run test:feed && npm run test:events && npm run test:harvest && npm run test:codes && npm run verify:schema",
     "update-codes": "node scripts/generate-codes.js",
     "build:css": "tailwindcss -i src/tailwind-input.css -o tailwind.css && node -e \"var c=require('csso'),f=require('fs');['tailwind.css','styles.css'].forEach(function(p){var r=c.minify(f.readFileSync(p,'utf8'));f.writeFileSync(p,r.css)});console.log('CSS minified')\"",
     "build:js": "node -e \"var t=require('terser'),f=require('fs');t.minify(f.readFileSync('script.js','utf8'),{compress:true,mangle:true}).then(function(r){f.writeFileSync('script.js',r.code);console.log('JS minified')})\"",
@@ -48,6 +49,7 @@
     "lighthouse:report": "node -e \"var f=require('fs'),p=['home','code','event','pvp','login','faq','beginners','xp'];console.log('| Page | Perf | A11y | BP | SEO | LCP | TBT | CLS |');console.log('|------|------|------|-----|-----|-----|-----|-----|');p.forEach(function(n){var file='./lighthouse-reports/'+n+'.report.json';if(!f.existsSync(file)){console.log('| '+n+' | missing report | | | | | | |');return}var r=JSON.parse(f.readFileSync(file,'utf8')),m=r.audits;console.log('| '+n+' | '+Math.round(r.categories.performance.score*100)+' | '+Math.round(r.categories.accessibility.score*100)+' | '+Math.round(r.categories['best-practices'].score*100)+' | '+Math.round(r.categories.seo.score*100)+' | '+m['largest-contentful-paint'].displayValue+' | '+m['total-blocking-time'].displayValue+' | '+m['cumulative-layout-shift'].displayValue+' |')});\"",
     "lighthouse:budget": "lhci collect --config=lighthouserc.js && lhci assert --config=lighthouserc.js",
     "test:feed": "node tests/creators-feed.test.js",
+    "test:codes": "node tests/promo-codes-generator.test.js",
     "generate-events": "node scripts/generate-event-timeline.js",
     "test:events": "node tests/event-timeline.test.js"
   },
