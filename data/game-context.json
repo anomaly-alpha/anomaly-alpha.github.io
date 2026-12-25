@@ -1,7 +1,7 @@
 {
   "_comment": "Verified game-context knowledge base. Every entry must cite a publisher-controlled source (Ubisoft Mobile support, the official Invincible GTG social accounts, or the official store listing). Do not add entries sourced only from creator videos: those describe one player's run, not the game's rules. Watch pages match entities by alias against a video's real title, description, and creator excerpt.",
   "game": "Invincible Guarding the Globe",
-  "updated": "2026-11-01",
+  "updated": "2026-12-25",
   "entities": [
     {
       "id": "boss-raid",
@@ -244,6 +244,23 @@
         "title": "Shops, not lootboxes: Cecil's Recruitment Department",
         "url": "https://apps.apple.com/us/app/invincible-guarding-the-globe/id6449294809",
         "verifiedAt": "2026-11-01"
+      }
+    },
+    {
+      "id": "black-friday",
+      "name": "Black Friday",
+      "type": "event",
+      "aliases": [
+        "black friday"
+      ],
+      "summary": "A Black Friday weekend event with double heroes, double elite rates, and extra multipliers.",
+      "guideHref": "/guide/event/",
+      "guideLabel": "Event rewards guide",
+      "source": {
+        "publisher": "Invincible: Guarding the Globe (official)",
+        "title": "The GDA considered keeping things reasonable this Black Friday",
+        "url": "https://x.com/InvincibleGtG/status/2126300014209110281",
+        "verifiedAt": "2026-12-25"
       }
     },
     {

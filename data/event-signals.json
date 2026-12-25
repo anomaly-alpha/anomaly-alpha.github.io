@@ -11,11 +11,16 @@
       "end": "2026-11-28",
       "videoCount": 16,
       "creatorCount": 7,
-      "status": "unlabelled",
-      "label": null,
-      "entityId": null,
-      "source": null,
-      "guideHref": null,
+      "status": "confirmed",
+      "label": "Black Friday",
+      "entityId": "black-friday",
+      "source": {
+        "publisher": "Invincible: Guarding the Globe (official)",
+        "title": "The GDA considered keeping things reasonable this Black Friday",
+        "url": "https://x.com/InvincibleGtG/status/2126300014209110281",
+        "verifiedAt": "2026-12-25"
+      },
+      "guideHref": "/guide/event/",
       "topCategory": "Events",
       "categories": {
         "Events": 6,
