@@ -1,10 +1,20 @@
 {
-  "updated": "2026-11-27",
-  "seoMonth": "2026-11",
+  "updated": "2026-12-25",
+  "seoMonth": "2026-12",
   "codes": [
     {
-      "code": "RAC3R8",
+      "code": "DEBBIE",
       "position": 1,
+      "gems": 400,
+      "tickets": 0,
+      "tier": "HIGH",
+      "dateAdded": "2026-12-14",
+      "verifiedAt": "2026-12-25",
+      "source": "https://ubisoft-mobile.helpshift.com/hc/en/57-invincible-guarding-the-globe/faq/2595-patch-notes-game-update-3-9-14-dec-26/"
+    },
+    {
+      "code": "RAC3R8",
+      "position": 2,
       "gems": 500,
       "tickets": 0,
       "tier": "HIGH",
@@ -14,7 +24,7 @@
     },
     {
       "code": "STACHE",
-      "position": 2,
+      "position": 3,
       "gems": 0,
       "tickets": 0,
       "rewards": [
@@ -34,7 +44,7 @@
     },
     {
       "code": "SAVE37",
-      "position": 4,
+      "position": 5,
       "gems": 500,
       "tickets": 0,
       "tier": "HIGH",
@@ -47,6 +57,8 @@
       "gems": 500,
       "tickets": 0,
       "tier": "HIGH",
+      "expired": true,
+      "expiredDate": "2026-12-25",
       "dateAdded": "2026-09-15",
       "verifiedAt": "2026-11-27",
       "source": "https://ubisoft-mobile.helpshift.com/hc/en/57-invincible-guarding-the-globe/faq/2567-patch-notes-game-update-3-6-15-sep-2026/"
@@ -80,13 +92,15 @@
       "gems": 500,
       "tickets": 0,
       "tier": "HIGH",
+      "expired": true,
+      "expiredDate": "2026-12-25",
       "dateAdded": "2026-08-18",
       "verifiedAt": "2026-11-27",
       "source": "https://ubisoft-mobile.helpshift.com/hc/en/57-invincible-guarding-the-globe/faq/2560-patch-notes-game-update-3-5-18-aug-2026/"
     },
     {
       "code": "TRICKY",
-      "position": 3,
+      "position": 4,
       "gems": 500,
       "tickets": 0,
       "reward": "500 Gems + 2 x Gold Dossiers",
@@ -301,6 +315,8 @@
       "tickets": 0,
       "reward": "1 x Kregg",
       "tier": "HIGH",
+      "expired": true,
+      "expiredDate": "2026-12-25",
       "dateAdded": "2026-04-01",
       "reactivated": true,
       "reactivatedDate": "2026-10-31"
@@ -328,6 +344,8 @@
       "tickets": 0,
       "reward": "5x GDA Behavioral Suppressant pieces, 5x GDA Synapse Breaker pieces",
       "tier": "HIGH",
+      "expired": true,
+      "expiredDate": "2026-12-25",
       "dateAdded": "2026-08-04"
     },
     {
@@ -336,6 +354,8 @@
       "tickets": 0,
       "reward": "1 x Bulletproof, 1 x Powerplex",
       "tier": "HIGH",
+      "expired": true,
+      "expiredDate": "2026-12-25",
       "dateAdded": "2026-08-31"
     },
     {
@@ -455,6 +475,8 @@
       "tickets": 0,
       "reward": "1 x Armoured Eve",
       "tier": "HIGH",
+      "expired": true,
+      "expiredDate": "2026-12-25",
       "dateAdded": "2026-06-07"
     },
     {

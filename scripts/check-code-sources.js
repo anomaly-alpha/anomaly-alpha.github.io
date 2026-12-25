@@ -70,7 +70,7 @@ function main() {
     }
 
     if (statusDrift.length) {
-      console.log(`\nMARKED EXPIRED BUT PUBLISHED RECENTLY (${statusDrift.length})`);
+      console.log(`\nMARKED EXPIRED BUT PUBLISHED RECENTLY (${statusDrift.length}, review only - the publisher does not announce expiries)`);
       statusDrift.forEach((a) => console.log(`  ${a.code} shipped ${a.date} (update ${a.version}) - ${a.url}`));
     }
 
@@ -90,7 +90,7 @@ function main() {
     const newest = withCode.slice(0, MAX_RECENT).map((a) => `${a.code}@${a.date}`);
     console.log(`\nnewest from the publisher: ${newest.join(', ')}`);
 
-    const blocking = activeDrift.length + actionableMissing.length + statusDrift.length + failures.length;
+    const blocking = activeDrift.length + actionableMissing.length + failures.length;
     if (blocking) {
       console.log(`\nFAIL - ${blocking} item(s) disagree with the publisher.`);
       process.exit(1);

@@ -1,4 +1,65 @@
 {
-  "updated": "2026-11-19",
-  "candidates": []
+  "updated": "2026-12-25",
+  "candidates": [
+    {
+      "code": "XMAS26",
+      "firstSeen": "2026-12-25",
+      "status": "pending",
+      "lastSeen": "2026-12-25",
+      "officialDate": null,
+      "officialUrl": null,
+      "reward": "(unknown)",
+      "evidence": "gtg.codes, reddit.com",
+      "sources": [
+        "https://gtg.codes/codes",
+        "https://gtg.codes/api/codes",
+        "https://www.reddit.com/r/invinciblegtg/comments/1yr58m2/new_code_xmas26"
+      ],
+      "reason": "no publisher date or verified reward - Advent Calendar code distributed via Discord"
+    },
+    {
+      "code": "H3R001",
+      "firstSeen": "2026-12-25",
+      "status": "pending",
+      "lastSeen": "2026-12-25",
+      "officialDate": null,
+      "officialUrl": null,
+      "reward": "(unknown)",
+      "evidence": "gtg.codes",
+      "sources": [
+        "https://gtg.codes/codes",
+        "https://gtg.codes/api/codes"
+      ],
+      "reason": "no publisher date or verified reward - Advent Calendar code distributed via Discord"
+    },
+    {
+      "code": "BRG3R0",
+      "firstSeen": "2026-12-25",
+      "status": "pending",
+      "lastSeen": "2026-12-25",
+      "officialDate": null,
+      "officialUrl": null,
+      "reward": "(unknown)",
+      "evidence": "gtg.codes",
+      "sources": [
+        "https://gtg.codes/codes",
+        "https://gtg.codes/api/codes"
+      ],
+      "reason": "no publisher date or verified reward - Advent Calendar code distributed via Discord"
+    },
+    {
+      "code": "AR3N45",
+      "firstSeen": "2026-12-25",
+      "status": "pending",
+      "lastSeen": "2026-12-25",
+      "officialDate": null,
+      "officialUrl": null,
+      "reward": "500 multiverse chips (community-reported)",
+      "evidence": "reddit.com",
+      "sources": [
+        "https://www.reddit.com/r/invinciblegtg/comments/1yn2560/todays_code_ar3n45"
+      ],
+      "reason": "no publisher date - reward reported only by a community post"
+    }
+  ]
 }

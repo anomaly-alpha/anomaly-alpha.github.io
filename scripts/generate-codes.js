@@ -130,7 +130,7 @@ const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', '
 // without waiting for the same primary source.
 //
 // verifiedAt/source are written only by harvest-codes.js from a real match against
-// the publisher's release notes, and only 4 of the 37 active codes currently have
+// the publisher's release notes, and only 3 of the 32 active codes currently have
 // one (the rest are sourced from dated social posts), so the provenance rides inside
 // this cell instead of occupying a column that would be dashes 89% of the time.
 function codeAddedCell(c) {

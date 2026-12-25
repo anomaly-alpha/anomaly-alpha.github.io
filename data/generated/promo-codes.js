@@ -1,7 +1,17 @@
 window.__PROMO_CODES=[
   {
-    "code": "RAC3R8",
+    "code": "DEBBIE",
     "position": 1,
+    "gems": 400,
+    "tickets": 0,
+    "tier": "HIGH",
+    "dateAdded": "2026-12-14",
+    "verifiedAt": "2026-12-25",
+    "source": "https://ubisoft-mobile.helpshift.com/hc/en/57-invincible-guarding-the-globe/faq/2595-patch-notes-game-update-3-9-14-dec-26/"
+  },
+  {
+    "code": "RAC3R8",
+    "position": 2,
     "gems": 500,
     "tickets": 0,
     "tier": "HIGH",
@@ -11,7 +21,7 @@ window.__PROMO_CODES=[
   },
   {
     "code": "STACHE",
-    "position": 2,
+    "position": 3,
     "gems": 0,
     "tickets": 0,
     "rewards": [
@@ -32,7 +42,7 @@ window.__PROMO_CODES=[
   },
   {
     "code": "TRICKY",
-    "position": 3,
+    "position": 4,
     "gems": 500,
     "tickets": 0,
     "reward": "500 Gems + 2 x Gold Dossiers",
@@ -41,7 +51,7 @@ window.__PROMO_CODES=[
   },
   {
     "code": "SAVE37",
-    "position": 4,
+    "position": 5,
     "gems": 500,
     "tickets": 0,
     "tier": "HIGH",
@@ -50,49 +60,12 @@ window.__PROMO_CODES=[
     "source": "https://ubisoft-mobile.helpshift.com/hc/en/57-invincible-guarding-the-globe/faq/2574-patch-notes-game-update-3-7-20-oct-2026/"
   },
   {
-    "code": "KREGG4",
-    "position": 5,
-    "gems": 0,
-    "tickets": 0,
-    "reward": "1 x Kregg",
-    "tier": "HIGH",
-    "dateAdded": "2026-04-01",
-    "reactivated": true,
-    "reactivatedDate": "2026-10-31"
-  },
-  {
-    "code": "UPDAT3",
-    "gems": 500,
-    "tickets": 0,
-    "tier": "HIGH",
-    "dateAdded": "2026-09-15",
-    "verifiedAt": "2026-11-27",
-    "source": "https://ubisoft-mobile.helpshift.com/hc/en/57-invincible-guarding-the-globe/faq/2567-patch-notes-game-update-3-6-15-sep-2026/"
-  },
-  {
-    "code": "RAID02",
-    "gems": 0,
-    "tickets": 0,
-    "reward": "1 x Bulletproof, 1 x Powerplex",
-    "tier": "HIGH",
-    "dateAdded": "2026-08-31"
-  },
-  {
     "code": "SPRACE",
     "gems": 0,
     "tickets": 0,
     "reward": "1 x Space Racer",
     "tier": "HIGH",
     "dateAdded": "2026-08-21"
-  },
-  {
-    "code": "BULL3T",
-    "gems": 500,
-    "tickets": 0,
-    "tier": "HIGH",
-    "dateAdded": "2026-08-18",
-    "verifiedAt": "2026-11-27",
-    "source": "https://ubisoft-mobile.helpshift.com/hc/en/57-invincible-guarding-the-globe/faq/2560-patch-notes-game-update-3-5-18-aug-2026/"
   },
   {
     "code": "THAEDS",
@@ -111,28 +84,12 @@ window.__PROMO_CODES=[
     "dateAdded": "2026-08-14"
   },
   {
-    "code": "RAID26",
-    "gems": 0,
-    "tickets": 0,
-    "reward": "5x GDA Behavioral Suppressant pieces, 5x GDA Synapse Breaker pieces",
-    "tier": "HIGH",
-    "dateAdded": "2026-08-04"
-  },
-  {
     "code": "INVCBL",
     "gems": 0,
     "tickets": 0,
     "reward": "1 x Invincible",
     "tier": "HIGH",
     "dateAdded": "2026-06-26"
-  },
-  {
-    "code": "SUMMER",
-    "gems": 200,
-    "tickets": 0,
-    "reward": "1 x Armoured Eve",
-    "tier": "HIGH",
-    "dateAdded": "2026-06-07"
   },
   {
     "code": "DINOSR",
