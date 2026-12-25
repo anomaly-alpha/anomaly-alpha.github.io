@@ -12,7 +12,7 @@ Display weekly gem reward sources with interactive filtering, dynamic charts, de
 - **Event** — Time-limited game events with ranking thresholds (500 gems: The Long Haul 300 top 5%, Earth's Defenders 200 top 10%)
 - **PvP (Player vs Player)** — Arena competition with league/rank system affecting payout (3 cards: Restricted Arena + Open Arena + Alliance War; ~1,850 at Elite II rank 13 defaults)
 - **Login** — Daily/weekly/monthly login rewards with streak mechanics (1,393/week: 910 daily + 460 weekly + 23 monthly)
-- **Code** — Promotional codes distributed through official channels. Single source of truth: `data/codes.json`. Generated outputs: `data/generated/promo-codes.js` and `guide/code/index.html` chips (via injection markers). Active leads with hand-positioned codes (`position`) then sorts newest-first by `dateAdded`; expired sort by `expiredDate` descending. 36 active codes + 19 expired, variable rewards including gems, Hero Shop Tickets, and hero shards. Redeemed via verification code at redeem.invincible.ubisoft.barcelona. See [ADR-001](docs/adr/ADR-001-promo-code-single-source-of-truth.md).
+- **Code** — Promotional codes distributed through official channels. Single source of truth: `data/codes.json`. Generated outputs: `data/generated/promo-codes.js` and `guide/code/index.html` chips (via injection markers). Active leads with hand-positioned codes (`position`) then sorts newest-first by `dateAdded`; expired sort by `expiredDate` descending. 32 active codes + 36 expired (as of 2026-12-25), variable rewards including gems, Hero Shop Tickets, and hero shards. Redeemed via verification code at redeem.invincible.ubisoft.barcelona. See [ADR-001](docs/adr/ADR-001-promo-code-single-source-of-truth.md).
   - **Code age indicator** (not expiry): Active codes show age bands based on `dateAdded`: green <10 days, yellow 10-20, orange 20-30, red >30. No claim about actual remaining days — the game doesn't publish expiry dates. Expired codes use the authoritative `expiredDate` field.
 
 ### Key Terms
@@ -42,8 +42,7 @@ Display weekly gem reward sources with interactive filtering, dynamic charts, de
 
 ### Mode System
 - **selectedModes** — Array of active category modes (`event`, `pvp`, `login`, `code`); defaults to `event`, `pvp`, `login` (code inactive by default)
-- **Forecast mode** — Layers on top of selectedModes. When active, a chart projects gem accumulation over custom timeframes using the current mode selections as baseline. Does NOT replace the card grid. Toggled via a "Forecast" button in the mode selector row.
-- **Forecaster implementation**: `initForecaster()` builds the panel and controls; `initForecastChart()` creates a dedicated Chart.js line chart instance (the 4th chart, separate from the 3 main charts). On first render it creates the chart; subsequent renders use `chart.update('none')`. Destroyed and recreated only when the forecaster panel is toggled off then on again. Controls include timeframe selector (1w/1m/3m/6m/1y), login consistency slider (100/75/50/25%), event participation toggle (Full/Partial/None), and promo codes per month (0/2/4/6/8). Produces 3 projection lines: conservative, expected, optimistic. Milestone panel shows projected dates to reach gem thresholds. **Note: Forecaster HTML elements not yet added to index.html — JS functions exist but are unreachable (dead code).**
+- **Forecast mode (never shipped)** — The forecaster prototype was never added to the DOM: its JS (`initForecaster()`, `initForecastChart()`, `renderForecast()`, `getMilestones()`, `shareForecast()`) was unreachable dead code and was removed from `script.js` on 2026-12-25. There is no Forecast button or panel in `index.html`.
 
 ### Card Modal System
 - Every reward card has an **info icon** (`.gem-card__info-btn`) that opens a **card modal**
@@ -59,7 +58,7 @@ Display weekly gem reward sources with interactive filtering, dynamic charts, de
 - **Hero Rank Up** — Separate from XP: requires hero duplicates or same-faction heroes. Progression: Rare → Rare+ → Elite → Elite+ → Exceptional → Exceptional+ → Epic → Epic+ → Legendary → Legendary+ → Seismic → Seismic+ → Omnipotent → Omnipotent+.
 
 ### Guide Pages (Topical Cluster)
-- `/guide/code/` — Promo code guide: 36 active codes with click-to-copy (`copyCode()`), redemption steps (verification code + redeem site), 5 tips
+- `/guide/code/` — Promo code guide: 32 active codes with click-to-copy (`copyCode()`), redemption steps (verification code + redeem site), 5 tips
 - `/guide/event/` — Event rewards guide: The Long Haul + Earth's Defenders strategies
 - `/guide/wish-event/` — Wish Event guide: event mechanics, wish targets, and reward expectations
 - `/guide/pvp/` — PvP guide: 14 leagues, payout tables, 3 arena modes, demotion zone
