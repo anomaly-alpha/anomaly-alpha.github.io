@@ -27,7 +27,7 @@ function appendMessage(userId, role, content, now = Date.now()) {
 
 function appendExchange(userId, userContent, assistantContent, now = Date.now(), expectedThread) {
   const tx = db.transaction(() => {
-    const current = db.prepare('SELECT status, started_at, origin_guild_id FROM confidant_threads WHERE user_id = ?').get(userId);
+    const current = db.prepare('SELECT thread_id, status, started_at, origin_guild_id FROM confidant_threads WHERE user_id = ?').get(userId);
     if (!current || current.status !== 'active') return false;
     if (expectedThread && current.thread_id !== expectedThread.thread_id) return false;
     db.prepare('INSERT INTO confidant_messages (user_id, role, content, created_at) VALUES (?, ?, ?, ?)').run(userId, 'user', userContent, now);
@@ -52,7 +52,7 @@ function getStoredMessageCount(userId) {
 
 function updateSummary(userId, summary, removeThroughId, expectedThread) {
   const tx = db.transaction(() => {
-    const current = db.prepare('SELECT status, started_at, origin_guild_id FROM confidant_threads WHERE user_id = ?').get(userId);
+    const current = db.prepare('SELECT thread_id, status, started_at, origin_guild_id FROM confidant_threads WHERE user_id = ?').get(userId);
     if (!current || current.status !== 'active') return false;
     if (expectedThread && current.thread_id !== expectedThread.thread_id) return false;
     db.prepare('UPDATE confidant_threads SET running_summary = ? WHERE user_id = ?').run(summary, userId);
