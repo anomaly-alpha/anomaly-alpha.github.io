@@ -99,15 +99,39 @@ run-to-run variance.
     `updateSummary()`. This is a real code bug: any call passing `expectedThread`
     (including the production Confidant flow) is rejected.
 
+## Resolution — fixes applied after the baseline pass
+
+- **`confidantStore.js` bug fixed**: `appendExchange()` and `updateSummary()` now select
+  `thread_id` alongside the other columns. Smoke `17-friend-confidant.js` passes.
+- **Smoke 08/11 fixed**: both now seed `setUserPreference(..., 'proactive_opt_in', 1)` for
+  the test users so `canInteract()` allows personal context (the tests previously relied on
+  the pre-gate behaviour).
+- **All skarn-bot smokes pass**: 35/35 with Node 24, including `16-presence-catalog.js`.
+- **skarn-bot `npm audit fix` applied**: `ws` and `semver` bumped in `package-lock.json`
+  only; `npm audit --omit=dev` now reports 0 vulnerabilities.
+- **skarn-rpc**: copied the local, gitignored `icon-registry.json` from
+  `skarn-bot/data/` into `skarn-rpc/data/` on this machine. `verify:shared-catalog`,
+  `check:presence`, `test:presence` and `test:all` now pass. Added a `win32` guard to the
+  POSIX mode check in `clean-news-cache.js` and to the mode assertions in
+  `test-activity-publisher.js` / `test-news-pipeline.js`; Linux still enforces 0700/0600.
+- **Event timeline**: added the `black-friday` entity to `data/game-context.json` backed
+  by the official post at `https://x.com/InvincibleGtG/status/2126300014209110281`
+  (verified 2026-12-25). `npm run generate-events` now reports 27 bursts: 11 confirmed,
+  4 derived, 12 unlabelled; four watch pages gained the Black Friday context block.
+- **Promo codes reviewed, no data change**: `UPDAT3` was observed dead on 2026-12-25
+  across multiple lists, so the review-only notice is expected. The four pending candidates
+  (`XMAS26`, `H3R001`, `BRG3R0`, `AR3N45`) are Advent Calendar codes announced via the
+  official X post (Dec 1–25, codes distributed in Discord); there is no publisher-dated
+  reward page for them yet, and `AR3N45`'s 500-multiverse-chips reward is community-only.
+  They stay in `data/code-candidates.json`.
+
 ## Follow-ups
 
-1. Fix `confidantStore.js` `appendExchange` / `updateSummary` to select `thread_id`.
-2. Update smoke 08/11 setup to opt the test user into `proactive_opt_in`, or decide whether
-   personal context should really share the proactive opt-in gate.
-3. Provide/rebuild the runtime `icon-registry.json` on machines running the RPC/shared
-   catalog checks, and consider surfacing that prerequisite in the README check output.
-4. Review the 4 pending promo-code candidates and the `UPDAT3` expiry notice.
-5. Optionally apply `npm audit fix` in `skarn-bot`.
-6. If named event labels are wanted for the 13 unlabelled bursts, add curated
+1. `icon-registry.json` is still a machine-local, gitignored runtime file; fresh checkouts
+   will need it (or a copy from `skarn-bot/data/`) before the shared-catalog checks pass.
+2. Keep watching the four pending Advent Calendar candidates for a publisher-dated reward
+   source; they auto-drop from the queue once verified or expired.
+3. If named event labels are wanted for the remaining 12 unlabelled bursts, add curated
    `data/game-context.json` entries only after finding publisher-controlled sources for
-   them.
+   them (e.g. "The Ones in Charge", "Art's Outlet" and "Hero Boot Camp" each have only one
+   qualifying creator in their windows).
