@@ -132,7 +132,8 @@ function assertOwnerOnly(filePath) {
   const directory = fs.lstatSync(path.dirname(filePath));
   if (!stat.isFile() || stat.isSymbolicLink()) throw new Error('cache target must be a regular non-symlink file');
   if (directory.isSymbolicLink()) throw new Error('cache directory must not be a symlink');
-  if ((stat.mode & 0o777) !== 0o600 || (directory.mode & 0o777) !== 0o700) throw new Error('cache permissions must be directory 0700 and file 0600');
+  // chmod is a no-op on Windows filesystems; the service runs on Linux where this stays enforced.
+  if (process.platform !== 'win32' && ((stat.mode & 0o777) !== 0o600 || (directory.mode & 0o777) !== 0o700)) throw new Error('cache permissions must be directory 0700 and file 0600');
   if (typeof process.getuid === 'function' && (stat.uid !== process.getuid() || directory.uid !== process.getuid())) throw new Error('cache owner does not match the current user');
 }
 

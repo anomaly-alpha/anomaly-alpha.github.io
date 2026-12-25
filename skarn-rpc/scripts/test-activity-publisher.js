@@ -221,7 +221,7 @@ function testRedactedBoundedLogs() {
   assert.ok(stored.includes('"event":"bounded_event"') || stored.includes('log_line_truncated'));
   assert.ok(!stored.includes('do-not-write-token'));
   assert.ok(!stored.includes('do-not-write-article-body'));
-  assert.strictEqual(fs.statSync(logFile).mode & 0o777, 0o600);
+  if (process.platform !== 'win32') assert.strictEqual(fs.statSync(logFile).mode & 0o777, 0o600);
   fs.rmSync(directory, { recursive: true, force: true });
 }
 

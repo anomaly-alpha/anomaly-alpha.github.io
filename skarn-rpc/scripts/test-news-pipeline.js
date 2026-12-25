@@ -238,8 +238,10 @@ async function testState() {
   assert.equal(validateNewsState(saved).ok, true);
   const loaded = loadNewsState(statePath, { now: NOW, maxAgeMs: 6 * 60 * 60 * 1000 });
   assert.equal(loaded.items.length, 1500);
-  assert.equal(fs.statSync(path.dirname(statePath)).mode & 0o777, 0o700);
-  assert.equal(fs.statSync(statePath).mode & 0o777, 0o600);
+  if (process.platform !== 'win32') {
+    assert.equal(fs.statSync(path.dirname(statePath)).mode & 0o777, 0o700);
+    assert.equal(fs.statSync(statePath).mode & 0o777, 0o600);
+  }
   assert.equal(fs.readdirSync(path.dirname(statePath)).filter(name => name.includes('.tmp-')).length, 0);
   assert.equal(loaded.items.some(item => item.id === 'item-1519'), false);
 
